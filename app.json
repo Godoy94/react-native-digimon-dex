@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Digimon Dex",
+    "slug": "react-native-digimon-dex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.godoy94.digimondex"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#070b1a",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.godoy94.digimondex"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "digimondex",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
